@@ -26,7 +26,9 @@ Proposer une solution utilisant le Decorator Pattern : UML + code JAVA (ou pseud
 
 #### UML
 
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/f8mPGMH/DSC-0001.jpg" alt="DSC-0001" border="0"></a>
 
+https://drive.google.com/file/d/1TKPpUzSGlrT1WpYxE2gRtSN1EM_Tq7jU/view?usp=sharing
 
 #### Code
 
