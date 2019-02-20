@@ -9,9 +9,9 @@
 - Les guerriers doivent accumuler de la rage
 - Les rôdeurs sont toujours accompagnés d’un familier qui possède son propre nom et son propre niveau. ils sont liés à la vie à la mort, si l’un meurt l’autre aussi.
 
-https://drive.google.com/open?id=1SUv_3G1ZOmt5WrihzzoMPaLQxkVWBe88
-<a href="https://ibb.co/5Y24ywy"><img src="https://i.ibb.co/k3MBfvf/DSC-0021.jpg" alt="DSC-0021" border="0"></a>
+<a href="https://ibb.co/5Y24ywy"><img src="https://i.ibb.co/k3MBfvf/DSC-0021.jpg" size=200 alt="DSC-0021" border="0"></a>
 
+https://drive.google.com/open?id=1SUv_3G1ZOmt5WrihzzoMPaLQxkVWBe88
 
 ## Exercice : Decorator pattern
 
