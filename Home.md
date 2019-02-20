@@ -11,3 +11,25 @@
 
 #### Ma réponse
 
+IMAGE
+
+## Exercice : Decorator pattern
+
+Soit la classe Email, avec un constructeur prenant le paramètre "texte" de type String 
+et la méthode envoyer() qui écrit dans la console le contenu de l'email
+On souhaite ajouter les fonctionnalités suivantes : 
+
+envoyer un texte avec signature ajoutée automatiquement
+envoyer un texte avec un "Bonjour madame, monsieur" ajouté automatiquement
+envoyer un texte avec une signature et un "Bonjour madame, monsieur" ajoutés automatiquement
+Proposer une solution utilisant le Decorator Pattern : UML + code JAVA (ou pseudo code) + code pour produire l'envoi des 3 messages cités
+
+#### UML
+
+
+
+#### Code
+
+
+
+#### Code pour l'envoi des trois messages cités
