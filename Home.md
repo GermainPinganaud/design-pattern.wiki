@@ -9,7 +9,7 @@
 - Les guerriers doivent accumuler de la rage
 - Les rôdeurs sont toujours accompagnés d’un familier qui possède son propre nom et son propre niveau. ils sont liés à la vie à la mort, si l’un meurt l’autre aussi.
 
-#### Ma réponse
+![Une photo de mon UML](https://drive.google.com/file/d/1SUv_3G1ZOmt5WrihzzoMPaLQxkVWBe88/view)
 
 IMAGE
 
